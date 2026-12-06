@@ -1,15 +1,21 @@
 # 🐈‍⬛
-**website**: [bless.sh/](https://bless.sh)
 
-- i am at uni studying sociology and computer science
-- i have worked in marketing and uix
-- 1x best new theme o_o 2x gem awards / obsidian
-- performance is my passion
+<pre>
+.......━━━━━━／／／／━.............<a href="https://bless.sh">bless.sh</a>..........
+.....·..━━━━━／／／━.......uni.....·..sociology.....·⋯.........
+...·····━━━━━━━／／·.......linguistics........·....computer.science....
+..······━━━━━━━━━·......    ...    ........marketing·····&·uix....
+.⋯·.━..━.·⋯.....    ....   .........................·..........
 
-projects:
-- daemon (drop soon)
-- blessed skyrim [bless.sh/skyrim](https://bless.sh/skyrim)
-- blessed dxvk [bless.sh/dxvk](https://bless.sh/dxvk)
-- blessed minecraft
-- aurora (soon)
-- daemon fonts
+........━━／／....projects....·⋯..........................
+.....·..uplink..........................pre-alpha·····.
+...·····daemon..........................alpha·········.
+..······blessed.skyrim..................<a href="https://bless.sh/skyrim">bless.sh/skyrim</a>
+.·······blessed.dxvk....................<a href="https://bless.sh/dxvk">bless.sh/dxvk</a>..
+........blessed.minecraft...............··············.
+.....·..aurora..........................pre-beta······.
+...·····daemon.fonts....................wip···········.
+..······origami.........................best.new.theme.'22..·..1x.gem.award
+.·······ultra.lobster...................1x.gem.award..
+.⋯·.━..━.·⋯.....    ....   ...........·.....    ...   ..........
+</pre>
